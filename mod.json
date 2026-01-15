@@ -1,0 +1,18 @@
+{
+	"geode": "4.10.0",
+	"gd": {
+		"win": "2.2074",
+		"android": "2.2074"
+	},
+	"id": "katoma.copy-unlock",
+	"name": "Copy Unlock",
+	"version": "v1.0.0",
+	"developer": "Katoma",
+	"description": "Adds a custom copy button to online levels.",
+	"tags" : [
+		"utility"
+	],
+	"dependencies": {
+		"geode.node-ids": ">=v1.20.0"
+	}
+}
